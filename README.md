@@ -1,14 +1,101 @@
-# 🎉 Portfolio Website - Professional CSS Design System
+# 🛡️ Aaryan R Londhe — Cybersecurity Professional Portfolio
 
-## Welcome! 👋
+[![GitHub Pages](https://img.shields.io/badge/Live%20Site-GitHub%20Pages-brightgreen?logo=github)](https://askcmmc.github.io/portfolio-website/)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 
-Your portfolio website features a **production-grade CSS design system** built with:
+## 🌐 Live URL
+
+**➡️ [https://askcmmc.github.io/portfolio-website/](https://askcmmc.github.io/portfolio-website/)**
+
+---
+
+## � About
+
+Personal portfolio website for **Aaryan R Londhe**, a Cybersecurity Professional specialising in:
+- Threat Detection & Incident Response
+- Vulnerability Management
+- Security Architecture
+
+---
+
+## ✨ Features
+
+This portfolio features a **production-grade CSS design system** built with:
 - ✅ CSS Variables (30+ design tokens)
 - ✅ CSS Grid with semantic layout
 - ✅ Mobile-first responsive design
 - ✅ Advanced animations
 - ✅ Professional web fonts
 - ✅ Complete documentation
+
+---
+
+## 🗂️ Project Structure
+
+```
+Portfolio Website/
+├── index.html          # Main HTML entry point
+├── css/
+│   ├── styles.css      # Main stylesheet with design tokens
+│   └── responsive.css  # Responsive / mobile-first overrides
+├── js/
+│   └── script.js       # Interactive behaviours
+├── assets/             # Images and static assets
+├── react-app/          # Optional React version (CRA)
+└── documentation/      # Full design system documentation
+```
+
+---
+
+## 🚀 Getting Started
+
+### View Locally
+```bash
+# Simply open index.html in your browser, or use a local server:
+npx serve .
+```
+
+### Deploy
+```bash
+# Automated deploy script included
+bash deploy.sh
+```
+
+---
+
+## 🛠️ Tech Stack
+
+| Layer | Technology |
+|-------|-----------|
+| Markup | HTML5 (semantic) |
+| Styling | CSS3 (custom properties, Grid, Flexbox) |
+| Scripting | Vanilla JavaScript (ES6+) |
+| Hosting | GitHub Pages |
+| Version Control | Git / GitHub |
+
+---
+
+## 📋 Report
+
+### Development Summary
+| Item | Detail |
+|------|--------|
+| Project | Cybersecurity Professional Portfolio |
+| Developer | Aaryan R Londhe |
+| Date Published | April 6, 2026 |
+| Repository | [AskCMMC/portfolio-website](https://github.com/AskCMMC/portfolio-website) |
+| Live URL | https://askcmmc.github.io/portfolio-website/ |
+| Primary Tech | HTML5, CSS3, Vanilla JS |
+| Design System | CSS Custom Properties (30+ tokens) |
+| Responsive | Yes — mobile-first breakpoints |
+| Accessibility | Semantic HTML, ARIA-friendly |
+| Performance | No external JS frameworks |
+
+---
+
+## 📚 Documentation
 
 ---
 
